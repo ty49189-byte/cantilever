@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cantilever Simulator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Cantilever Simulator</h1>
+    <p>Cantilever Beam Analysis & Simulation Tool</p>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <div class="container">
+
+    <!-- LEFT PANEL -->
+    <div class="panel left">
+
+      <h2>Beam Settings</h2>
+
+      <input type="number" id="length" placeholder="Beam Length (m)">
+      
+      <h3>➕ Add Load</h3>
+
+      <input type="number" id="loadValue" placeholder="Load (N)">
+      <input type="number" id="loadPosition" placeholder="Position (m)">
+      
+      <button onclick="addLoad()">Add Load</button>
+
+      <ul id="loadList"></ul>
+
+      <button class="run-btn" onclick="runSimulation()">Run Simulation</button>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="panel right">
+
+      <!-- BEAM VISUAL -->
+      <h2>Beam Visualization</h2>
+      <div id="beamCanvas" class="beam"></div>
+
+      <!-- SHEAR FORCE -->
+      <h2>Shear Force Diagram</h2>
+      <div class="chart-container">
+        <canvas id="sfChart"></canvas>
+      </div>
+
+      <!-- BENDING MOMENT -->
+      <h2>Bending Moment Diagram</h2>
+      <div class="chart-container">
+        <canvas id="bmChart"></canvas>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- APP SCRIPT -->
+  <script type="module" src="app.js"></script>
+
+</body>
+</html>

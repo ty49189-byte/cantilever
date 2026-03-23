@@ -1,0 +1,192 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 20px;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #38bdf8;
+}
+
+header p {
+  color: #94a3b8;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+/* PANELS */
+.panel {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.left {
+  width: 30%;
+}
+
+.right {
+  width: 70%;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #334155;
+  color: white;
+}
+
+input:focus {
+  outline: 2px solid #38bdf8;
+}
+
+/* BUTTONS */
+button {
+  margin-top: 12px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #0ea5e9;
+  transform: scale(1.03);
+}
+
+/* RUN BUTTON */
+.run-btn {
+  background: #22c55e;
+}
+
+.run-btn:hover {
+  background: #16a34a;
+}
+
+/* LOAD LIST */
+#loadList {
+  margin-top: 10px;
+  list-style: none;
+}
+
+#loadList li {
+  background: #334155;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* BEAM */
+.beam {
+  width: 100%;
+  height: 80px;
+  background: linear-gradient(to right, #64748b, #cbd5f5);
+  border-radius: 10px;
+  position: relative;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+/* FIXED SUPPORT */
+.beam::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 100%;
+  background: #ef4444;
+}
+
+/* LOAD ARROWS */
+.load {
+  position: absolute;
+  top: -30px;
+  width: 2px;
+  height: 30px;
+  background: yellow;
+}
+
+.load::after {
+  content: '↓';
+  position: absolute;
+  top: 20px;
+  left: -5px;
+  color: yellow;
+  font-size: 18px;
+}
+
+/* CHART CONTAINER (IMPORTANT FIX) */
+.chart-container {
+  width: 100%;
+  height: 300px;
+  margin-top: 10px;
+}
+
+/* CANVAS (CRITICAL FIX) */
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+  background: #020617;
+  border-radius: 10px;
+  display: block;
+}
+
+/* HEADINGS */
+h2 {
+  margin-top: 10px;
+  color: #38bdf8;
+}
+
+h3 {
+  margin-top: 15px;
+  color: #cbd5f5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left, .right {
+    width: 100%;
+  }
+}
+
+/* BEAM ANIMATION EFFECT */
+.beam {
+  transition: transform 0.2s ease-out;
+  transform-origin: left center;
+}
